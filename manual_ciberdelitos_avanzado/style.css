@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; margin:0; padding:0; background-color:#f4f4f9; }
+header { background-color:#0a3d62; color:#fff; padding:1rem; text-align:center; }
+nav { background-color:#3c6382; display:flex; justify-content:space-around; padding:0.5rem; }
+nav button { background-color:#78e08f; border:none; padding:0.5rem 1rem; cursor:pointer; border-radius:5px; }
+section { display:none; padding:1rem 2rem; }
+section.active { display:block; }
+img { max-width:100%; margin:1rem 0; border-radius:5px; }
+video { max-width:100%; margin:1rem 0; border-radius:5px; }
+.quiz { margin-top:1rem; }
+.quiz button { margin-top:0.5rem; }
+.feedback { margin-top:0.5rem; font-weight:bold; }

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manual Interactivo Avanzado de Ciberdelitos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Manual Interactivo Avanzado de Investigación de Ciberdelitos en Honduras</h1></header>
+<nav>
+<button onclick="showSection('intro')">Introducción</button>
+<button onclick="showSection('legal')">Marco Legal</button>
+<button onclick="showSection('procedimientos')">Procedimientos</button>
+<button onclick="showSection('herramientas')">Herramientas</button>
+<button onclick="showSection('casos')">Casos Reales</button>
+</nav>
+<main>
+<section id="intro" class="active">
+<h2>Introducción a los Ciberdelitos</h2>
+<img src="images/tipos_ciberdelitos.jpg" alt="Tipos de ciberdelitos">
+<video controls>
+<source src="https://sample-videos.com/video123/mp4/480/big_buck_bunny_480p_5mb.mp4" type="video/mp4">
+</video>
+<div class="quiz">
+<h3>Quiz 1: Identificación de ciberdelitos</h3>
+<p>¿Cuál es un ejemplo de phishing?</p>
+<button onclick="checkAnswer(this, 'correct')">Correo fraudulento solicitando datos</button>
+<button onclick="checkAnswer(this, 'wrong')">Mensaje de bienvenida de un sitio web</button>
+<div class="feedback"></div>
+</div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
